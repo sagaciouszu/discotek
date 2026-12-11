@@ -2,7 +2,7 @@
 
 Kirigami GUI for the Sony MZ-NF610 NetMD recorder. It manages tracks, titles, and disc groups, and records audio to disc.
 
-Discotek uses the libnetmd-core library from the mz-nf610-driver project. The core sources are vendored in `libnetmd-core/` so this repo builds on its own. Kernel drivers and the command-line tool live in that project.
+Discotek uses the libnetmd-core library from [mz-nf610-driver](https://github.com/sagaciouszu/mz-nf610-driver). The core sources are vendored in `libnetmd-core/` so this repo builds on its own. Kernel drivers and the command-line tool live in that project.
 
 ## Building
 
