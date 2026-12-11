@@ -2,6 +2,8 @@
 
 ![License](https://img.shields.io/github/license/sagaciouszu/discotek) ![Release](https://img.shields.io/github/v/release/sagaciouszu/discotek) ![Downloads](https://img.shields.io/github/downloads/sagaciouszu/discotek/total)
 
+![Discotek showing three recorded tracks](docs/screenshot-device.png)
+
 Kirigami GUI for the Sony MZ-NF610 NetMD recorder. It manages tracks, titles, and disc groups, and records audio to disc.
 
 Discotek uses the libnetmd-core library from [mz-nf610-driver](https://github.com/sagaciouszu/mz-nf610-driver). The core sources are vendored in `libnetmd-core/` so this repo builds on its own. Kernel drivers and the command-line tool live in that project.
