@@ -110,7 +110,9 @@ Kirigami.ApplicationWindow {
                 }
 
                 ColumnLayout {
-                    anchors.fill: parent
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    anchors.top: parent.top
                     anchors.margins: Kirigami.Units.largeSpacing
                     visible: backend.hasDevice
                     width: parent.width
@@ -125,12 +127,13 @@ Kirigami.ApplicationWindow {
                     ColumnLayout {
                         spacing: Kirigami.Units.smallSpacing
                         component StatusRow: RowLayout {
+                            spacing: Kirigami.Units.largeSpacing
                             required property string label
                             required property string value
                             Controls.Label {
                                 text: label
                                 color: Kirigami.Theme.disabledTextColor
-                                Layout.preferredWidth: Kirigami.Units.gridUnit * 2.2
+                                Layout.preferredWidth: Kirigami.Units.gridUnit * 3.4
                             }
                             Controls.Label { text: value }
                         }
@@ -189,7 +192,7 @@ Kirigami.ApplicationWindow {
                         }
                         TransportButton {
                             text: "Restart track"
-                            icon.name: "document-revert"
+                            icon.name: "view-refresh-symbolic"
                             onClicked: backend.restartTrack()
                         }
                     }
