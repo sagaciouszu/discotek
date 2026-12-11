@@ -1,1 +1,4 @@
 build/
+build-release/
+pkg-staging/
+*.tar.gz
